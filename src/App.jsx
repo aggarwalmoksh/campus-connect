@@ -51,6 +51,7 @@ export default function App() {
           <Route path='*' element={<main className='container'><p>Page not found</p></main>} />
         </Routes>
       </Suspense>
+      <footer className='footer'>Made by Moksh Aggarwal</footer>
     </>
   );
 }
